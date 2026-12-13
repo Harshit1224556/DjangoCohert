@@ -1,0 +1,13 @@
+from django.shortcuts import render
+
+# Create your views here.
+
+from django.http import HttpResponse
+
+def student_info(request):
+    return HttpResponse(
+        "<h1>Student Information: </h1>"
+        "<p>Name: Harshit Sharma</h1"
+        "<p>Course: BCA </p>"
+        "<p>Roll no: 25</p>"
+    )
