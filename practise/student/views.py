@@ -3,7 +3,7 @@ from django.shortcuts import render
 # Create your views here.
 
 from django.http import HttpResponse
-
+from django.http import JsonResponse
 def student_info(request):
     return HttpResponse(
         "<h1>Student Information: </h1>"
@@ -36,3 +36,12 @@ def display_request(request):
         f"request method: {method}</br>"
         f"request path: {path}"
     )
+
+def displayjson(request):
+    method={
+        "name":"Harshit",
+        "age":20,
+        "course":"BCA"
+    }
+
+    return JsonResponse(method)
