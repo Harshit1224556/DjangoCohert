@@ -11,3 +11,28 @@ def student_info(request):
         "<p>Course: BCA </p>"
         "<p>Roll no: 25</p>"
     )
+
+
+def calculate(request):
+    a = 20
+    b = 30
+    sum = a+b
+
+    return HttpResponse(
+        f"Sum = {sum}"
+    )
+
+def evenodd(request):
+    a = 21
+    if(a%2==0):
+        return HttpResponse("given number is even")
+    else:
+        return HttpResponse("given number is odd")
+
+def display_request(request):
+    method = request.method
+    path = request.path
+    return HttpResponse(
+        f"request method: {method}</br>"
+        f"request path: {path}"
+    )
