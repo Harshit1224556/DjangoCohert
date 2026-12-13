@@ -51,3 +51,7 @@ def gocalculate(request):
 
 def studentname(request,name):
     return HttpResponse(f"Name: {name}")
+
+def calculateuser(request,a,b):
+    sum = a+b
+    return HttpResponse(f"Sum: {sum}")
