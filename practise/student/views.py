@@ -55,3 +55,7 @@ def studentname(request,name):
 def calculateuser(request,a,b):
     sum = a+b
     return HttpResponse(f"Sum: {sum}")
+
+def search(request):
+    course = request.GET.get('course','not provided')
+    return HttpResponse(f"Course: {course}")
