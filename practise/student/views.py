@@ -1,5 +1,5 @@
 from django.shortcuts import render
-
+from django.shortcuts import redirect
 # Create your views here.
 
 from django.http import HttpResponse
@@ -45,3 +45,6 @@ def displayjson(request):
     }
 
     return JsonResponse(method)
+
+def gocalculate(request):
+    return redirect('calculate')
