@@ -6,5 +6,6 @@ urlpatterns = [
     path('check/',views.evenodd),
     path('inf/',views.display_request),
     path('disjson/',views.displayjson),
-    path('rdrcheck/',views.gocalculate)
+    path('rdrcheck/',views.gocalculate),
+    path('studentname/<str:name>/',views.studentname)
 ]

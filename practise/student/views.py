@@ -48,3 +48,6 @@ def displayjson(request):
 
 def gocalculate(request):
     return redirect('calculate')
+
+def studentname(request,name):
+    return HttpResponse(f"Name: {name}")
