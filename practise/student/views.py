@@ -59,3 +59,6 @@ def calculateuser(request,a,b):
 def search(request):
     course = request.GET.get('course','not provided')
     return HttpResponse(f"Course: {course}")
+
+def home(request):
+    return render(request,'student/home.html')

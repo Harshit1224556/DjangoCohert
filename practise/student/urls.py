@@ -9,5 +9,6 @@ urlpatterns = [
     path('rdrcheck/',views.gocalculate),
     path('studentname/<str:name>/',views.studentname),
     path('calculateuser/<int:a>/<int:b>/',views.calculateuser),
-    path('search/',views.search)
+    path('search/',views.search),
+    path('',views.home)
 ]
