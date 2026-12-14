@@ -81,3 +81,8 @@ def studentprofile(request):
     }
 
     return render(request,'student/stdpro.html',data)
+
+def result(request):
+    marks = 50
+    return render(request,'student/result.html',{'marks':marks})
+
