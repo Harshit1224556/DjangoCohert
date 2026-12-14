@@ -62,3 +62,12 @@ def search(request):
 
 def home(request):
     return render(request,'student/home.html')
+
+
+def studentdynamicdata(request):
+    data={
+       "name":"Harshit",
+       "age":20,
+       "course":"BTECH"
+    }
+    return render(request,'student/studentdata.html',data)
