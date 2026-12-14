@@ -69,5 +69,15 @@ def studentdynamicdata(request):
        "name":"Harshit",
        "age":20,
        "course":"BTECH"
-    }
+    }        
     return render(request,'student/studentdata.html',data)
+
+def studentprofile(request):
+    data = {
+        "name":"Harshit",
+        "age":21,
+        "cgpa":8.8,
+        "course":"BCA"
+    }
+
+    return render(request,'student/stdpro.html',data)

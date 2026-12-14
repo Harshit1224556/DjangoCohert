@@ -11,5 +11,6 @@ urlpatterns = [
     path('calculateuser/<int:a>/<int:b>/',views.calculateuser),
     path('search/',views.search),
     path('dynamicdata/',views.studentdynamicdata,name='dynamicdata'),
-    path('',views.home)
+    path('studentprofile/',views.studentprofile,name='studentprofile'),
+    path('',views.home,name='home')
 ]
