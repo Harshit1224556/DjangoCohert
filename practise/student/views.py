@@ -4,6 +4,8 @@ from django.shortcuts import redirect
 
 from django.http import HttpResponse
 from django.http import JsonResponse
+
+from django.http import Http404
 def student_info(request):
     return HttpResponse(
         "<h1>Student Information: </h1>"
@@ -85,4 +87,21 @@ def studentprofile(request):
 def result(request):
     marks = 50
     return render(request,'student/result.html',{'marks':marks})
+
+
+def student_details(request,id):
+    students={
+        101:{'name':'Harshit','course':'BCA'},
+        102:{'name':'Aryan','course':'BCA'},
+        103:{'name':'Priya','course':'BCA'}
+    }
+
+    if id not in students:
+        raise Http404("Student not found")
+    data = {
+        'id':id,
+        'student':students[id]
+    }
+
+    return render(request,'student/student_details.html',data)
 
