@@ -105,3 +105,15 @@ def student_details(request,id):
 
     return render(request,'student/student_details.html',data)
 
+
+def about(request):
+    return render(request,'student/about.html')
+
+
+
+def search(request):
+
+    course = request.GET.get('course')
+    if(course):
+        return HttpResponse(f"Searching for {course}")
+    return render(request,'student/search.html')
